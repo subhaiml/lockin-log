@@ -157,3 +157,64 @@ The most significant improvement was successfully applying the lessons learned f
 **Status:** All core learning and coding tasks completed. Official CS50 automated verification has not been performed.
 
 ---
+## Day 06 — 16–17 December 2026
+
+**Focus:** Python Libraries, Big-O & First DSA Problems — CS50P Lecture 4
+
+### Completed
+- Note: 16 December's scheduled card (CS50P Lecture 3 and first 2 problems of Problem Set 3) was already completed ahead of schedule on 15 December (Day 05).
+- Completed CS50P Lecture 4: Libraries.
+- Completed the first 3 assigned problems of Problem Set 4.
+- Learned the fundamentals of Big-O notation.
+- Started NeetCode 150 (Arrays & Hashing) and solved my first two LeetCode problems:
+  - LC 217 — Contains Duplicate (Easy, using a Python `set`)
+  - LC 242 — Valid Anagram (Easy, completed ahead of 18 December)
+
+### Cumulative Progress
+
+- CS50P lectures completed: 5 (Lectures 0–4)
+- Programming exercises solved: 13
+- DSA problems solved: 2 (LC 217, LC 242)
+- Compulsory learning backlog: 0
+- Roadmap days completed: 6
+
+### Tomorrow — Day 07
+
+- Complete CS50P Lecture 5: Unit Tests (`pytest`, `assert`).
+- Complete Problem Set 5, problem 1.
+- Redo LC 217 — Contains Duplicate from scratch (since LC 242 is already done).
+- Update logs and commit work.
+
+**Status:** All tasks through 17 December completed (plus LC 242 completed ahead of schedule).
+
+---
+## Day 07 — 18 December 2026
+
+**Focus:** Unit Testing in Python — CS50P Lecture 5 (`pytest`, `assert`)
+
+### Completed
+- Completed CS50P Lecture 5: Unit Tests (`pytest`, `assert`).
+- Completed Problem Set 5, problem 1.
+- Redid LC 217 — Contains Duplicate from scratch.
+- Completed all Week 0 tasks through 18 December with no backlog remaining.
+- Updated `log.md` and `dsa-tracker.md` for commit.
+
+### Cumulative Progress (Week 0 Complete)
+
+- CS50P lectures completed: 6 (Lectures 0–5)
+- Programming exercises solved: 14 (assigned Week 0 exercises across PS0–PS5)
+- DSA problems solved: 2/150 (LC 217, LC 242) + 1 redo from scratch (LC 217)
+- Compulsory learning backlog: 0
+- Roadmap days completed: 7
+
+### Next — Weekend & Week 1 (Day 08 — Mon 21 Dec)
+
+- **Sat 19 Dec & Sun 20 Dec (Rest, 0 h):** Rest days; optional 10-minute look at Monday's card on Sunday.
+- **Mon 21 Dec (Normal, ~4 h):**
+  - Code: CS50P Lecture 6 (File I/O), Problem Set 6 (first 2 problems); DSA **LC 1 — Two Sum** & **LC 49 — Group Anagrams**.
+  - Math: 3Blue1Brown Essence of Linear Algebra, chapters 1 and 2.
+  - Systems: MIT Missing Semester 2020, Lecture 1 (Course overview and the shell).
+
+**Status:** All Week 0 tasks through 18 December completed.
+
+---
